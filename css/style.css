@@ -381,6 +381,7 @@ b { font-weight: 800; }
 .listen-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .listen-links a { color: #fff; border: 2px solid rgba(255,255,255,.5); border-radius: 999px; padding: 6px 18px; text-decoration: none; font-size: 14px; font-weight: 700; }
 .listen-links a:hover { background: #fff; color: var(--ink); }
+.listen.follow { margin-top: 24px; }
 
 /* ---------- footer ---------- */
 .site-footer { background: var(--yellow); border-top: 3px solid var(--ink); padding: 40px 0 48px; text-align: center; }
